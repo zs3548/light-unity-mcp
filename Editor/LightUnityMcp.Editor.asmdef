@@ -1,0 +1,6 @@
+{
+  "name": "LightUnityMcp.Editor",
+  "rootNamespace": "CodexLightMcp.Editor",
+  "includePlatforms": ["Editor"],
+  "autoReferenced": true
+}
